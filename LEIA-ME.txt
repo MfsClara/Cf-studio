@@ -1,0 +1,61 @@
+CF STUDIO — PORTFÓLIO CINEMATOGRÁFICO
+Clara | Desenvolvimento web e design
+
+COMO ABRIR
+1. Extraia o ZIP em uma nova pasta. Não misture com versões anteriores.
+2. Abra a pasta cf-studio. Ela contém o index.html e as pastas css, js, assets e demos.
+3. Você pode abrir index.html diretamente; para testar todos os recursos e o PWA,
+   prefira um servidor local. No terminal aberto dentro da pasta cf-studio, execute:
+       python3 -m http.server 8768 --bind 127.0.0.1
+   Abra http://127.0.0.1:8768/
+4. Se a aparência ficar sem estilo, verifique se as duas pastas css e assets foram
+   extraídas junto do index.html e atualize a página. Não mova apenas o HTML.
+
+PÁGINAS
+index.html — apresentação 3D, carrossel manual, cinco áreas e processo.
+projetos.html — catálogo com busca e filtros, incluindo os quatro projetos.
+servicos.html — dezesseis serviços, valores iniciais de referência e briefing.
+sobre.html — apresentação, monograma, ferramentas e processo.
+contato.html — formulário real de orçamento incorporado do Google Forms e briefing local opcional.
+maison-cafe.html, maison-royale.html, iron-district.html, kora.html — estudos de caso.
+demos/kora/index.html — demonstração interativa local, sem login ou sincronização.
+demos/iron-district/index.html — demonstração completa da academia, incorporada ao portfólio.
+
+CÓDIGO
+css/style.css — identidade, componentes, layout e elementos 3D.
+css/responsive.css — ajustes para tablets e celulares.
+js/preferences.js — tema inicial e preferência de movimento.
+js/translations.js — idioma português/inglês.
+js/main.js — menu, tema, filtros e galeria.
+js/animations.js — animações de entrada/rolagem e interação 3D.
+js/carousel.js — carrossel manual, setas, gestos e teclado.
+js/contact.js — briefing local e cópia de texto.
+Os arquivos estão formatados, com comentários, indentação e caminhos relativos.
+A cópia pública do Kora também foi formatada sem alterar sua lógica.
+A demonstração IRON DISTRICT mantém seus arquivos originais.
+
+PUBLICAÇÃO
+Crie ou utilize um repositório público chamado cf-studio.
+Envie somente o conteúdo da pasta cf-studio; index.html deve ficar na raiz do repositório.
+No GitHub, abra Settings > Pages > Deploy from a branch > main > / (root) > Save.
+Endereço esperado após a publicação: https://mfsclara.github.io/cf-studio/
+
+PRIVACIDADE E PROJETOS
+As imagens dos projetos são composições ilustrativas baseadas nos assets originais,
+não capturas de tela dos sites. Os links externos do Maison Café e Maison Royale foram preservados;
+verifique se os endereços continuam ativos antes de divulgar. IRON DISTRICT e Kora
+funcionam dentro da pasta demos, sem repositórios separados. O portfólio não oferece
+links para repositórios ou código-fonte. Se os repositórios forem públicos,
+continuarão acessíveis externamente pelo GitHub.
+O Kora é a edição de portfólio pública, com dados fictícios e armazenamento local
+independente. Nenhuma versão familiar, token, senha ou arquivo do cofre foi incluído.
+Não insira informações pessoais ou confidenciais no briefing ou nos projetos de teste.
+O briefing é local e não envia dados. O formulário de orçamento utiliza o link
+público de resposta fornecido pelo estúdio e envia as respostas ao Google Forms.
+A planilha privada e o script de gestão não fazem parte do site. O endereço de
+e-mail exclusivo do estúdio fica visível na página de contato.
+Os projetos são conceituais; não representam clientes reais. A IA é utilizada para revisão e identificação de possíveis erros nos projetos.
+Os valores iniciais de referência são em reais, condicionados ao escopo e à disponibilidade.
+As demais áreas do estúdio são habilidades em desenvolvimento.
+Nenhum telefone pessoal, endereço físico ou e-mail pessoal foi adicionado.
+Fontes Space Grotesk, DM Sans e DM Mono: licenças OFL em assets/fonts.

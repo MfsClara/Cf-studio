@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="CF Studio — portfólio de Clara, desenvolvedora web e designer. Projetos conceituais em HTML, CSS e JavaScript.">
+        <title>Projetos | CF Studio</title>
+        <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+        <script src="js/preferences.js"></script>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/responsive.css">
+        <script defer src="js/translations.js"></script>
+        <script defer src="js/main.js"></script>
+        <script defer src="js/animations.js"></script>
+        <script defer src="js/carousel.js"></script>
+        <script defer src="js/contact.js"></script>
+    </head>
+    <body data-page="projetos.html" data-title-pt="Projetos" data-title-en="Work">
+        <a class="skip" href="#main"><span data-pt="Pular para o conteúdo" data-en="Skip to content">Pular para o conteúdo</span></a>
+        <header class="header">
+            <div class="wrap header-inner">
+                <a class="brand" href="index.html" aria-label="CF Studio"><span class="monogram" aria-hidden="true"><span>C</span><span>F</span></span><span class="brand-name">STUDIO</span></a>
+                <nav id="nav" aria-label="Menu / Navigation">
+                    <a href="index.html"><span data-pt="Início" data-en="Home">Início</span></a>
+                    <a href="projetos.html" aria-current="page"><span data-pt="Projetos" data-en="Work">Projetos</span></a>
+                    <a href="servicos.html"><span data-pt="Serviços" data-en="Services">Serviços</span></a>
+                    <a href="sobre.html"><span data-pt="Sobre" data-en="About">Sobre</span></a>
+                    <a href="contato.html"><span data-pt="Contato" data-en="Contact">Contato</span></a>
+                </nav>
+                <div class="tools">
+                    <button class="tool" id="lang" type="button" aria-label="Alterar idioma">EN</button>
+                    <button class="tool theme" id="theme" type="button" aria-label="Alternar tema">☀</button>
+                    <button class="tool motion" id="motion" type="button" aria-label="Reduzir animações" aria-pressed="false"><span aria-hidden="true">≈</span></button>
+                    <a href="contato.html" class="btn primary header-cta"><span data-pt="Planejar projeto" data-en="Plan a project">Planejar projeto</span> <span class="arrow" aria-hidden="true">↗</span></a>
+                    <button class="tool menu-toggle" id="menu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">☰</button>
+                </div>
+            </div>
+        </header>
+        <main id="main">
+            <section class="wrap subhero">
+                <p class="kicker" data-pt="PORTFÓLIO" data-en="PORTFOLIO">PORTFÓLIO</p>
+                <h1 data-pt="Projetos." data-en="Work.">Projetos.</h1>
+                <p data-pt="Experiências digitais conceituais, desenvolvidas para praticar diferentes linguagens visuais e funcionalidades." data-en="Concept digital experiences developed to practise different visual languages and features.">Experiências digitais conceituais, desenvolvidas para praticar diferentes linguagens visuais e funcionalidades.</p>
+                <p class="preview-caption" data-pt="Explore as composições visuais e os links para cada projeto." data-en="Explore the visual compositions and links to each project.">Explore as composições visuais e os links para cada projeto.</p>
+            </section>
+            <section class="wrap section compact">
+                <div class="filters">
+                    <div class="tabs" id="project-tabs">
+                        <button data-filter="all" class="active" aria-pressed="true"><span data-pt="Todos" data-en="All">Todos</span></button>
+                        <button data-filter="food" aria-pressed="false"><span data-pt="Gastronomia" data-en="Food">Gastronomia</span></button>
+                        <button data-filter="hotel" aria-pressed="false"><span data-pt="Hotelaria" data-en="Hospitality">Hotelaria</span></button>
+                        <button data-filter="fitness" aria-pressed="false">Fitness</button>
+                        <button data-filter="app" aria-pressed="false"><span data-pt="Aplicativos" data-en="Apps">Aplicativos</span></button>
+                    </div>
+                    <label class="search"><span class="sr-only"><span data-pt="Buscar projeto" data-en="Search work">Buscar projeto</span></span><input id="project-search" type="search" placeholder="Buscar projeto..." data-placeholder-pt="Buscar projeto..." data-placeholder-en="Search work..."></label>
+                </div>
+                <p class="meta" id="project-count" aria-live="polite"></p>
+                <div class="project-grid" id="project-list">
+                    <article class="project-card" data-category="food">
+                        <a href="maison-cafe.html" class="project-image cafe" aria-label="Maison Café"><div class="device-mock" aria-hidden="true">
+                                <div class="device-browser">
+                                    <div class="window-chrome">
+                                        <i></i>
+                                        <i></i>
+                                        <i></i>
+                                        <span>Maison Café</span>
+                                    </div>
+                                    <div class="device-photo">
+                                        <img src="assets/images/cafe-hero.jpg" alt="" loading="lazy">
+                                        <span class="device-title">Maison Café</span>
+                                    </div>
+                                </div>
+                                <div class="device-phone">
+                                    <div class="phone-notch"></div>
+                                    <img src="assets/images/cafe-product.jpg" alt="" loading="lazy">
+                                    <span>Maison Café</span>
+                                </div>
+                            </div><span class="project-arrow" aria-hidden="true">↗</span></a>
+                        <div class="project-info">
+                            <div>
+                                <p class="meta"><span data-pt="Gastronomia" data-en="Food &amp; hospitality">Gastronomia</span> · <span data-pt="Projeto conceitual" data-en="Concept project">Projeto conceitual</span></p>
+                                <h3><a href="maison-cafe.html">Maison Café</a></h3>
+                                <p data-pt="Uma cafeteria conceitual que combina elegância, hospitalidade e um cardápio digital interativo." data-en="A conceptual coffee shop combining elegance, hospitality and an interactive digital menu.">Uma cafeteria conceitual que combina elegância, hospitalidade e um cardápio digital interativo.</p>
+                            </div>
+                            <a href="maison-cafe.html" class="link"><span data-pt="Ver estudo de caso" data-en="View case study">Ver estudo de caso</span> <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                    <article class="project-card" data-category="hotel">
+                        <a href="maison-royale.html" class="project-image royale" aria-label="Maison Royale Hotel"><div class="device-mock" aria-hidden="true">
+                                <div class="device-browser">
+                                    <div class="window-chrome">
+                                        <i></i>
+                                        <i></i>
+                                        <i></i>
+                                        <span>Maison Royale Hotel</span>
+                                    </div>
+                                    <div class="device-photo">
+                                        <img src="assets/images/royale-hero.jpg" alt="" loading="lazy">
+                                        <span class="device-title">Maison Royale Hotel</span>
+                                    </div>
+                                </div>
+                                <div class="device-phone">
+                                    <div class="phone-notch"></div>
+                                    <img src="assets/images/royale-ocean.jpg" alt="" loading="lazy">
+                                    <span>Maison Royale Hotel</span>
+                                </div>
+                            </div><span class="project-arrow" aria-hidden="true">↗</span></a>
+                        <div class="project-info">
+                            <div>
+                                <p class="meta"><span data-pt="Hotelaria" data-en="Hospitality">Hotelaria</span> · <span data-pt="Projeto conceitual" data-en="Concept project">Projeto conceitual</span></p>
+                                <h3><a href="maison-royale.html">Maison Royale Hotel</a></h3>
+                                <p data-pt="Um resort fictício à beira-mar, com uma experiência completa de busca e reserva de acomodações." data-en="A fictional beachfront resort with a full accommodation search and booking experience.">Um resort fictício à beira-mar, com uma experiência completa de busca e reserva de acomodações.</p>
+                            </div>
+                            <a href="maison-royale.html" class="link"><span data-pt="Ver estudo de caso" data-en="View case study">Ver estudo de caso</span> <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                    <article class="project-card" data-category="fitness">
+                        <a href="iron-district.html" class="project-image iron" aria-label="IRON DISTRICT"><div class="device-mock" aria-hidden="true">
+                                <div class="device-browser">
+                                    <div class="window-chrome">
+                                        <i></i>
+                                        <i></i>
+                                        <i></i>
+                                        <span>IRON DISTRICT</span>
+                                    </div>
+                                    <div class="device-photo">
+                                        <img src="assets/images/iron-hero.jpg" alt="" loading="lazy">
+                                        <span class="device-title">IRON DISTRICT</span>
+                                    </div>
+                                </div>
+                                <div class="device-phone">
+                                    <div class="phone-notch"></div>
+                                    <img src="assets/images/iron-strength.jpg" alt="" loading="lazy">
+                                    <span>IRON DISTRICT</span>
+                                </div>
+                            </div><span class="project-arrow" aria-hidden="true">↗</span></a>
+                        <div class="project-info">
+                            <div>
+                                <p class="meta"><span data-pt="Fitness" data-en="Fitness">Fitness</span> · <span data-pt="Projeto conceitual" data-en="Concept project">Projeto conceitual</span></p>
+                                <h3><a href="iron-district.html">IRON DISTRICT</a></h3>
+                                <p data-pt="Uma academia premium conceitual com catálogo de modalidades, planos, calendário e painel demonstrativo do aluno." data-en="A conceptual premium gym with class catalogue, memberships, calendar and demo member dashboard.">Uma academia premium conceitual com catálogo de modalidades, planos, calendário e painel demonstrativo do aluno.</p>
+                            </div>
+                            <a href="iron-district.html" class="link"><span data-pt="Ver estudo de caso" data-en="View case study">Ver estudo de caso</span> <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                    <article class="project-card kora-card" data-category="app">
+                        <a href="kora.html" class="project-image kora-art" aria-label="Kora — estudo de caso"><div class="kora-mock" aria-hidden="true">
+                                <div class="mock-chrome">
+                                    <i></i>
+                                    <i></i>
+                                    <i></i>
+                                    <span>kora.</span>
+                                    <span class="mock-topline"></span>
+                                </div>
+                                <div class="mock-app">
+                                    <aside class="mock-side">
+                                        <b>kora<span>.</span></b>
+                                        <i class="mock-nav active" data-pt="⌂ Início" data-en="⌂ Home">⌂ Início</i>
+                                        <i class="mock-nav" data-pt="≋ Finanças" data-en="≋ Finances">≋ Finanças</i>
+                                        <i class="mock-nav" data-pt="▦ Agenda" data-en="▦ Calendar">▦ Agenda</i>
+                                        <i class="mock-nav" data-pt="◉ Pessoas" data-en="◉ People">◉ Pessoas</i>
+                                        <i class="mock-nav" data-pt="⚙ Ajustes" data-en="⚙ Settings">⚙ Ajustes</i>
+                                    </aside>
+                                    <div class="mock-main">
+                                        <div class="mock-title">
+                                            <strong data-pt="Visão geral" data-en="Overview">Visão geral</strong>
+                                            <span data-pt="Tudo · Pessoal · Trabalho" data-en="All · Personal · Work">Tudo · Pessoal · Trabalho</span>
+                                        </div>
+                                        <div class="mock-balances">
+                                            <div>
+                                                <small data-pt="Entradas" data-en="Income">Entradas</small>
+                                                <b>R$ 0,00</b>
+                                            </div>
+                                            <div>
+                                                <small data-pt="Saídas" data-en="Expenses">Saídas</small>
+                                                <b>R$ 0,00</b>
+                                            </div>
+                                            <div>
+                                                <small data-pt="Saldo" data-en="Balance">Saldo</small>
+                                                <b>R$ 0,00</b>
+                                            </div>
+                                        </div>
+                                        <div class="mock-panels">
+                                            <div>
+                                                <strong data-pt="Próximos 7 dias" data-en="Next 7 days">Próximos 7 dias</strong>
+                                                <span class="mock-empty" data-pt="Nenhum compromisso" data-en="No appointments">Nenhum compromisso</span>
+                                                <div class="mock-lines">
+                                                    <i></i>
+                                                    <i></i>
+                                                    <i></i>
+                                                </div>
+                                            </div>
+                                            <div>
+                                                <strong data-pt="Acertos pendentes" data-en="Pending settlements">Acertos pendentes</strong>
+                                                <span class="mock-empty" data-pt="Tudo em dia" data-en="All up to date">Tudo em dia</span>
+                                                <div class="mock-lines">
+                                                    <i></i>
+                                                    <i></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="mock-button">+</div>
+                                    </div>
+                                </div>
+                            </div><span class="project-arrow" aria-hidden="true">↗</span></a>
+                        <div class="project-info">
+                            <div>
+                                <p class="meta"><span data-pt="Aplicativo web · Organização" data-en="Web app · Organisation">Aplicativo web · Organização</span></p>
+                                <h3><a href="kora.html">Kora</a></h3>
+                                <p data-pt="Um organizador que reúne finanças, agenda e pessoas, com contextos pessoal e profissional em uma interface instalável." data-en="An installable organiser bringing finances, calendar and people together with personal and work contexts.">Um organizador que reúne finanças, agenda e pessoas, com contextos pessoal e profissional em uma interface instalável.</p>
+                            </div>
+                            <a href="kora.html" class="link"><span data-pt="Ver estudo de caso" data-en="View case study">Ver estudo de caso</span> <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                </div>
+                <p class="empty" id="empty-projects" hidden><span data-pt="Nenhum projeto corresponde a esta pesquisa." data-en="No projects match this search.">Nenhum projeto corresponde a esta pesquisa.</span></p>
+            </section>
+        </main>
+        <footer class="footer">
+            <div class="wrap footer-main">
+                <div>
+                    <a class="brand" href="index.html" aria-label="CF Studio"><span class="monogram" aria-hidden="true"><span>C</span><span>F</span></span><span class="brand-name">STUDIO</span></a>
+                    <p><span data-pt="Design que conecta. Código que transforma." data-en="Design that connects. Code that transforms.">Design que conecta. Código que transforma.</span></p>
+                </div>
+                <div class="footer-nav">
+                    <a href="index.html"><span data-pt="Início" data-en="Home">Início</span></a>
+                    <a href="projetos.html" aria-current="page"><span data-pt="Projetos" data-en="Work">Projetos</span></a>
+                    <a href="servicos.html"><span data-pt="Serviços" data-en="Services">Serviços</span></a>
+                    <a href="sobre.html"><span data-pt="Sobre" data-en="About">Sobre</span></a>
+                    <a href="contato.html"><span data-pt="Contato" data-en="Contact">Contato</span></a>
+                </div>
+                <div>
+                    <p class="muted"><span data-pt="Projetos conceituais e demonstrativos." data-en="Concept and demonstration projects.">Projetos conceituais e demonstrativos.</span></p>
+                </div>
+            </div>
+            <div class="wrap footer-bottom">
+                <span>© CF Studio</span>
+                <span data-pt="Portfólio de desenvolvedora web e designer." data-en="Web developer and designer portfolio.">Portfólio de desenvolvedora web e designer.</span>
+            </div>
+        </footer>
+        <dialog id="modal">
+            <button class="modal-close tool" aria-label="Fechar / Close">×</button>
+            <div id="modal-content"></div>
+        </dialog>
+        <div id="toast" role="status" aria-live="polite"></div>
+    </body>
+</html>
